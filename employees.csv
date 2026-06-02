@@ -1,0 +1,51 @@
+employee_id,first_name,last_name,role,department,age,retired,dependants,marital_status
+2394,Charlene,Hill,Technical Support Engineer,Support,31,False,2,married or civil partner
+2420,Kevin,Lane,CEO,Management,33,False,3,married or civil partner
+2392,Donald,Baker,Sales Manager,Sales,31,False,3,married or civil partner
+2437,Pamela,Walker,DevOps/Software Engineer,Engineering,39,False,4,single
+2421,Paige,Price,CEO,Management,66,True,1,married or civil partner
+2403,Malcolm,Smith,Customer Support Representative,Support,39,False,2,married or civil partner
+2416,Mitchell,Lewis,AI/Data Scientist,Engineering,70,True,2,single
+2411,,Doyle,AI/Data Scientist,Engineering,44,False,1,married or civil partner
+2389,Karen,Williams,DevOps/Software Engineer,Engineering,46,False,1,Complicated
+2423,Kate,Bell,Customer Support Representative,Support,69,True,2,married or civil partner
+2399,Amelia,Allen,Customer Support Representative,Support,47,False,2,married or civil partner
+2435,Suzanne,Baker,CTO,Management,70,True,2,divorced
+2400,Damien,Lawrence,Technical Support Engineer,Support,26,False,2,married or civil partner
+2398,Leslie,Bennett,DevOps/Software Engineer,Engineering,57,False,3,Complicated
+2406,Leah,Spencer,Customer Support Representative,Support,58,False,2,widowed
+2404,Donna,Shah,AI/Data Scientist,Engineering,37,False,Unknown,married or civil partner
+2438,Damien,Ward,DevOps/Software Engineer,Engineering,56,False,1,married or civil partner
+2413,Pamela,Bray,AI/Data Scientist,Engineering,62,False,2,married or civil partner
+2395,Iain,Kay,AI/Data Scientist,Engineering,28,False,2,married or civil partner
+2412,Tina,Shaw,CFO,Management,52,False,1,single
+2396,Nicholas,Harvey,Customer Support Representative,Support,54,False,3,married or civil partner
+2407,James,Simpson,DevOps/Software Engineer,Engineering,25,False,2,married or civil partner
+2425,Tracy,Holland,Technical Support Engineer,Support,45,False,2,single
+2402,Katie,Adams,AI/Data Scientist,Engineering,31,False,1,married or civil partner
+2422,Lynda,Bond,DevOps/Software Engineer,Engineering,44,False,2,married or civil partner
+2426,,Dean,Account Manager,Sales,36,False,2,married or civil partner
+2414,Malcolm,Barber,AI/Data Scientist,Engineering,40,False,2,married or civil partner
+2390,Margaret,Sims,Sales Manager,Sales,49,False,3,widowed
+2393,Sophie,Rogers,DevOps/Software Engineer,Engineering,39,False,3,Complicated
+2433,Bradley,Davies,Customer Support Representative,Support,53,False,2,married or civil partner
+2410,Charles,Page,AI/Data Scientist,Engineering,62,False,1,married or civil partner
+2436,Callum,Browne,Customer Support Representative,Support,64,False,1,widowed
+2405,Douglas,Williams,CEO,Management,39,False,1,married or civil partner
+2432,,Wright,HR Coordinator,HR,52,False,3,married or civil partner
+2427,Dorothy,Smith,Customer Support Representative,Support,54,False,2,single
+2409,Francesca,Morgan,Account Manager,Sales,47,False,3,single
+2397,Jake,Williams,DevOps/Software Engineer,Engineering,52,False,2,married or civil partner
+2431,Mathew,Cox,Customer Support Representative,Support,54,False,2,single
+2430,Elliot,Warner,Technical Support Engineer,Support,26,False,Unknown,married or civil partner
+2417,Adam,Craig,Account Manager,Sales,25,False,1,widowed
+2391,Adam,Davies,Customer Support Representative,Support,29,False,3,married or civil partner
+2428,Martyn,Carr,HR Manager,HR,29,False,1,single
+2415,Deborah,Rees,DevOps/Software Engineer,Engineering,44,False,3,married or civil partner
+2419,Jason,Cooper,DevOps/Software Engineer,Engineering,52,False,2,married or civil partner
+2429,Janet,Nicholson,Technical Support Engineer,Support,46,False,1,married or civil partner
+2408,Francis,Turner,AI/Data Scientist,Engineering,66,True,3,married or civil partner
+2434,Victor,Hyde,AI/Data Scientist,Engineering,68,True,1,single
+2401,Dorothy,Bruce,DevOps/Software Engineer,Engineering,49,False,1,married or civil partner
+2418,Francesca,Gordon,Sales Manager,Sales,52,False,2,married or civil partner
+2424,Georgina,Spencer,Sales Manager,Sales,67,True,1,married or civil partner
